@@ -4,7 +4,7 @@ A static, unlisted GitHub Pages site for Josef Familonidis’s Windows apps. The
 
 The page is kept out of search with `<meta name="robots" content="noindex, nofollow">` and a `robots.txt` that disallows everything. Do not add a sitemap, and do not link this site from a public profile until you are ready to list it.
 
-Builds are **not** committed here. Each app is published as a GitHub Release asset. Cleaned zips (source stripped) live in `../release-assets/` and should be uploaded to a release whose tag is `<app-id>-<version>`, for example `neopulse-1.0.11`. Pulse Monitor was renamed to NeoPulse; the apps.json id stays `pulse-monitor` so `app.html?id=pulse-monitor` still works (an `aliases` entry also accepts `neopulse`). Older release tags such as `pulse-monitor-1.0.10` are left in place.
+Builds are **not** committed here. Each app is published as a GitHub Release asset. Cleaned zips (source stripped) live in `../release-assets/` and should be uploaded to a release whose tag is `<app-id>-<version>`, for example `neopulse-1.0.11`. NeoPulse keeps the internal apps.json id `pulse-monitor`, so existing `app.html?id=pulse-monitor` links still work; an `aliases` entry also accepts `neopulse`.
 
 ## GitHub owner
 

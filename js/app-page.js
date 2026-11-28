@@ -7,9 +7,18 @@
   }
 
   function shotList(app) {
-    if (app.screenshots && app.screenshots.length) return app.screenshots;
-    if (app.screenshot && !app.placeholder) return [app.screenshot];
-    return [];
+    var raw = (app.screenshots && app.screenshots.length)
+      ? app.screenshots
+      : ((app.screenshot && !app.placeholder) ? [app.screenshot] : []);
+    return raw.map(function (item, i) {
+      if (item && typeof item === "object") {
+        return {
+          src: item.src || item.path || "",
+          alt: item.alt || (app.name + " screenshot")
+        };
+      }
+      return { src: item, alt: app.name + " screenshot" };
+    }).filter(function (item) { return item.src; });
   }
 
   function shotHtml(app) {
@@ -20,19 +29,20 @@
       var cap = capText ? '<p class="shot-caption">' + N.escapeHtml(capText) + "</p>" : "";
       var thumbs = "";
       if (shots.length > 1) {
-        thumbs = '<div class="shot-thumbs" role="list">' + shots.map(function (src, i) {
+        thumbs = '<div class="shot-thumbs" role="list">' + shots.map(function (shot, i) {
           return (
             '<button type="button" class="shot-thumb' + (i === 0 ? " is-active" : "") +
-              '" data-shot="' + N.escapeHtml(src) +
-              '" aria-label="' + N.escapeHtml(app.name) + " screenshot " + (i + 1) + '">' +
-              '<img src="' + N.escapeHtml(src) + '" alt=""></button>'
+              '" data-shot="' + N.escapeHtml(shot.src) +
+              '" data-alt="' + N.escapeHtml(shot.alt) +
+              '" aria-label="' + N.escapeHtml(shot.alt) + '">' +
+              '<img src="' + N.escapeHtml(shot.src) + '" alt=""></button>'
           );
         }).join("") + "</div>";
       }
       return (
         '<div class="shot-gallery">' +
-          '<div class="app-hero-shot"><img id="shot-main" src="' + N.escapeHtml(shots[0]) +
-            '" alt="' + N.escapeHtml(app.name) + ' screenshot" data-lightbox></div>' +
+          '<div class="app-hero-shot"><img id="shot-main" src="' + N.escapeHtml(shots[0].src) +
+            '" alt="' + N.escapeHtml(shots[0].alt) + '" data-lightbox></div>' +
           thumbs + cap +
         "</div>"
       );
@@ -91,6 +101,8 @@
         var src = btn.getAttribute("data-shot");
         if (!src) return;
         main.src = src;
+        var alt = btn.getAttribute("data-alt");
+        if (alt) main.setAttribute("alt", alt);
         gallery.querySelectorAll(".shot-thumb").forEach(function (b) {
           b.classList.toggle("is-active", b === btn);
         });

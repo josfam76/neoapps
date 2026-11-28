@@ -29,7 +29,7 @@
       "download": "https://github.com/josfam76/neoapps/releases/download/neopulse-1.0.11/NeoPulse-1.0.11.zip",
       "filename": "NeoPulse-1.0.11.zip",
       "sizeBytes": 2391258,
-      "screenshot": "images/pulse-monitor/main.png",
+      "screenshot": "images/pulse-monitor/full.png",
       "screenshotCaption": null,
       "icon": null,
       "placeholder": false,
@@ -40,28 +40,26 @@
           "version": "1.0.11",
           "date": "2026-11-28",
           "changes": [
-            "Renamed Pulse Monitor to NeoPulse (window titles, header, About, docs and code).",
+            "The app is now NeoPulse in window titles, the header, About, docs and code.",
             "Settings are now saved to `%AppData%\\NeoPulse\\settings.json`.",
-            "On first start, if that file is missing, existing Pulse Monitor settings (`%AppData%\\PulseMonitor\\settings.json`) are copied over automatically (theme, hidden cards, card order and window layout)."
-          ]
-        },
-        {
-          "version": "1.0.10",
-          "date": "",
-          "changes": [
-            "Window size, position and maximized state are remembered",
-            "Drag a card onto another to reorder; the order is saved",
-            "Settings → Reset to defaults clears the saved layout"
+            "On first start, if that file is missing, existing settings are copied over automatically (theme, hidden cards, card order and window layout)."
           ]
         }
       ],
       "screenshots": [
-        "images/pulse-monitor/main.png",
-        "images/pulse-monitor/1-dashboard.png",
-        "images/pulse-monitor/2-compact.png",
-        "images/pulse-monitor/3-settings.png"
+        {
+          "src": "images/pulse-monitor/full.png",
+          "alt": "NeoPulse showing all nine cards"
+        },
+        {
+          "src": "images/pulse-monitor/main.png",
+          "alt": "NeoPulse"
+        },
+        {
+          "src": "images/pulse-monitor/settings.png",
+          "alt": "NeoPulse settings"
+        }
       ],
-      "formerly": "Pulse Monitor",
       "aliases": [
         "neopulse"
       ],
@@ -69,12 +67,10 @@
       "downloadReport": {
         "name": "NeoPulse",
         "tags": [
-          "neopulse-",
-          "pulse-monitor-"
+          "neopulse-"
         ],
         "filenames": [
-          "NeoPulse-",
-          "PulseMonitor-"
+          "NeoPulse-"
         ]
       }
     },
