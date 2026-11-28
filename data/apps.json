@@ -3,21 +3,21 @@
   "apps": [
     {
       "id": "pulse-monitor",
-      "name": "Pulse Monitor",
-      "version": "1.0.10",
+      "name": "NeoPulse",
+      "version": "1.0.11",
       "tagline": "A clean, at-a-glance hardware monitor for Windows.",
-      "description": "Pulse Monitor detects your hardware at startup and shows the most important live readings on a single screen, with no scrolling. CPU, GPU, memory and drive load sit next to temperatures, power draw and fan speeds, along with top processes and network info. Pick from three themes (Ultra Modern, Retro and RetroAmp), choose which cards to show, and drag them into the layout you like. The app remembers that layout the next time it starts.",
+      "description": "NeoPulse detects your hardware at startup and shows the most important live readings on a single screen, with no scrolling. CPU, GPU, memory and drive load sit next to temperatures, power draw and fan speeds, along with top processes and network info. Pick from three themes (Ultra Modern, Retro and RetroAmp), choose which cards to show, and drag them into the layout you like. The app remembers that layout the next time it starts.",
       "features": [
         "CPU, GPU, memory and drive usage with temperatures, power (W) and fan speeds (RPM)",
-        "Automatic hardware detection at startup",
-        "Drive cards with type, used space and read/write activity",
-        "Top Processes card, sortable by CPU, memory or disk",
+        "Automatic hardware detection at startup (CPU, GPU, drives in Windows disk order, motherboard fans)",
+        "Drive cards with the drive type, used space and read/write activity",
+        "Top Processes card (6 rows, CPU, memory and disk columns, sorted by clicking a header)",
         "Network card with speeds, local and public IP, gateway, DNS, link speed and Wi-Fi SSID",
         "Three themes: Ultra Modern, Retro and RetroAmp",
-        "Show or hide cards, pick a theme, and reset to defaults",
+        "Setup window to show or hide cards, pick a theme and reset to defaults",
         "Drag and drop to reorder cards; window size, position and card order are saved",
-        "Low CPU use, and it pauses while minimized",
-        "Optional PawnIO driver for full sensor access (the app can install it for you)"
+        "Everything fits on one screen; uses very little CPU and pauses while minimized",
+        "Optional PawnIO driver installer (via winget or the signed official installer) for full sensor access"
       ],
       "requirements": [
         "Windows 10 or 11, 64-bit",
@@ -25,17 +25,26 @@
         "Administrator rights (needed to read hardware sensors)",
         "PawnIO driver for full sensor readings (optional; the app can install it)"
       ],
-      "run": "Unzip and run PulseMonitor/bin/PulseMonitor.exe.",
-      "download": "https://github.com/josfam76/neoapps/releases/download/pulse-monitor-1.0.10/PulseMonitor-1.0.10.zip",
-      "filename": "PulseMonitor-1.0.10.zip",
-      "sizeBytes": 2391571,
-      "screenshot": "images/pulse-monitor/1-dashboard.png",
+      "run": "Unzip and run NeoPulse/bin/NeoPulse.exe.",
+      "download": "https://github.com/josfam76/neoapps/releases/download/neopulse-1.0.11/NeoPulse-1.0.11.zip",
+      "filename": "NeoPulse-1.0.11.zip",
+      "sizeBytes": 2391258,
+      "screenshot": "images/pulse-monitor/main.png",
       "screenshotCaption": null,
       "icon": null,
       "placeholder": false,
       "comingSoon": false,
       "prerelease": false,
       "changelog": [
+        {
+          "version": "1.0.11",
+          "date": "2026-11-28",
+          "changes": [
+            "Renamed Pulse Monitor to NeoPulse (window titles, header, About, docs and code).",
+            "Settings are now saved to `%AppData%\\NeoPulse\\settings.json`.",
+            "On first start, if that file is missing, existing Pulse Monitor settings (`%AppData%\\PulseMonitor\\settings.json`) are copied over automatically (theme, hidden cards, card order and window layout)."
+          ]
+        },
         {
           "version": "1.0.10",
           "date": "",
@@ -47,10 +56,27 @@
         }
       ],
       "screenshots": [
+        "images/pulse-monitor/main.png",
         "images/pulse-monitor/1-dashboard.png",
         "images/pulse-monitor/2-compact.png",
         "images/pulse-monitor/3-settings.png"
-      ]
+      ],
+      "formerly": "Pulse Monitor",
+      "aliases": [
+        "neopulse"
+      ],
+      "releaseTag": "neopulse-1.0.11",
+      "downloadReport": {
+        "name": "NeoPulse",
+        "tags": [
+          "neopulse-",
+          "pulse-monitor-"
+        ],
+        "filenames": [
+          "NeoPulse-",
+          "PulseMonitor-"
+        ]
+      }
     },
     {
       "id": "neoplay",

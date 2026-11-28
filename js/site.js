@@ -32,8 +32,14 @@
   }
 
   function findApp(apps, id) {
+    if (!id) return null;
     for (var i = 0; i < apps.length; i++) {
-      if (apps[i].id === id) return apps[i];
+      var app = apps[i];
+      if (app.id === id) return app;
+      var aliases = app.aliases || [];
+      for (var j = 0; j < aliases.length; j++) {
+        if (aliases[j] === id) return app;
+      }
     }
     return null;
   }
@@ -64,8 +70,9 @@
     if (direct) return String(direct).split("OWNER").join(owner);
     var repo = (site && site.githubRepo) || "neoapps";
     var version = (item && item.version) || app.version;
+    var tag = (item && item.releaseTag) || app.releaseTag || (app.id + "-" + version);
     return "https://github.com/" + owner + "/" + repo + "/releases/download/" +
-      app.id + "-" + version + "/" + filename;
+      tag + "/" + filename;
   }
 
   function formatSize(bytes) {

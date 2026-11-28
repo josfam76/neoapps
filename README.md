@@ -4,7 +4,7 @@ A static, unlisted GitHub Pages site for Josef Familonidis’s Windows apps. The
 
 The page is kept out of search with `<meta name="robots" content="noindex, nofollow">` and a `robots.txt` that disallows everything. Do not add a sitemap, and do not link this site from a public profile until you are ready to list it.
 
-Builds are **not** committed here. Each app is published as a GitHub Release asset. Cleaned zips (source stripped) live in `../release-assets/` and should be uploaded to a release whose tag is `<app-id>-<version>`, for example `pulse-monitor-1.0.10`.
+Builds are **not** committed here. Each app is published as a GitHub Release asset. Cleaned zips (source stripped) live in `../release-assets/` and should be uploaded to a release whose tag is `<app-id>-<version>`, for example `neopulse-1.0.11`. Pulse Monitor was renamed to NeoPulse; the apps.json id stays `pulse-monitor` so `app.html?id=pulse-monitor` still works (an `aliases` entry also accepts `neopulse`). Older release tags such as `pulse-monitor-1.0.10` are left in place.
 
 ## GitHub owner
 
@@ -32,7 +32,7 @@ Open http://127.0.0.1:8080/ — on localhost, Download buttons serve the cleaned
 2. From the `neoapps` folder:
 
 ```
-python tools/add_release.py pulse-monitor path/to/PulseMonitor-1.0.11.zip 1.0.11 \
+python tools/add_release.py pulse-monitor path/to/NeoPulse-1.0.11.zip 1.0.11 \
   --date 2026-11-12 \
   --change "Fixed fan speed on some boards." \
   --change "Saved layouts survive a theme change."

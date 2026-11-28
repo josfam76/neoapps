@@ -140,6 +140,7 @@
         "<div>" + shotHtml(app) + "</div>" +
         '<div class="app-hero-info">' +
           '<div class="card-head"><h1>' + N.escapeHtml(app.name) + "</h1>" + badges + "</div>" +
+          (app.formerly ? '<p class="formerly">Formerly ' + N.escapeHtml(app.formerly) + "</p>" : "") +
           (app.tagline ? '<p class="tagline">' + N.escapeHtml(app.tagline) + "</p>" : "") +
           desc + actions + run +
         "</div>" +
