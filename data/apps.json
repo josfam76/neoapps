@@ -673,7 +673,7 @@
     {
       "id": "neocommander",
       "name": "NeoCommander",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "tagline": "A portable two-panel file manager for Windows, inspired by Norton Commander and Windows Explorer.",
       "description": "NeoCommander is a portable two-panel file manager for Windows, inspired by Norton Commander (NC) and Windows Explorer. It pairs a fast keyboard-driven workflow (tabs, F-keys, queued copy and move, multi-rename, folder sync) with Explorer's shell context menu, thumbnails, Recycle Bin and drag and drop, plus extras like Quick Commands, a terminal panel, drive-wide search, disk usage and FTP/SFTP. No installer: unzip and run, in English, Swedish or Greek.",
       "features": [
@@ -694,15 +694,26 @@
         "Self-contained zip: nothing else to install",
         "Framework-dependent zip: .NET 8 Desktop Runtime (x64)"
       ],
-      "download": "https://github.com/josfam76/neoapps/releases/download/neocommander-1.0.1/NeoCommander-1.0.1-win-x64.zip",
-      "filename": "NeoCommander-1.0.1-win-x64.zip",
-      "sizeBytes": 69287239,
+      "download": "https://github.com/josfam76/neoapps/releases/download/neocommander-1.0.2/NeoCommander-1.0.2-win-x64.zip",
+      "filename": "NeoCommander-1.0.2-win-x64.zip",
+      "sizeBytes": 69304586,
       "screenshot": "images/neocommander/1-ultramodern.png",
       "icon": "images/neocommander-icon.png",
       "comingSoon": false,
       "prerelease": false,
       "run": "Unzip and run NeoCommander/NeoCommander.exe. There is no installer.",
       "changelog": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-01",
+          "changes": [
+            "Fixed: a deleted folder stayed in the navigation tree (for example `D:\\Temp\\Current\\C` after deleting `Current`), and its parent kept its chevron. Tree nodes loaded their subfolders once and never looked again. The tree now follows folder changes in place: after a delete, new folder, rename, move, copy or extract in the app, whenever a panel loads or refreshes a folder (including the automatic refresh when something changes on disk outside the app), when you expand a folder again, and for every expanded folder on Refresh (Ctrl+R). Only the changed subfolders are added or removed, so the other expanded folders and the scroll position stay as they were; a folder's chevron goes away when its last subfolder is deleted and comes back when one is created. If the highlighted folder (or one above it) is deleted, the highlight simply moves to the panel's folder and the panels stay where they are.",
+            "Opening a folder that another program created after its parent was shown in the tree (for example by typing its path) now also adds it to the tree and highlights it, instead of stopping at the parent.",
+            "The tree does not watch the folders it shows (no folder watchers, no open handles), so it never stops you from deleting, renaming or ejecting an expanded folder. The checks run in the background, so a slow network share cannot freeze the window.",
+            "Fixed: Rename in the Windows right-click menu did nothing. Windows leaves that command to the file manager hosting the menu (Explorer catches it and starts its own rename), so asking Windows to run it has no effect. NeoCommander now reads the command's verb (Unicode, or ANSI for older extensions) and runs its own Rename (as F2 / Shift+F6) for the right-clicked item, or Multi-Rename when several are selected; the panel and the navigation tree show the new name right away. All other commands (Open, Cut, Copy, Paste, Create shortcut, Delete, Properties and those of shell extensions such as WinRAR, 7-Zip, Git, Defender or PowerRename) still go to Windows unchanged. After any command that can change files (Delete, Paste, Create shortcut, New ▸, extension commands), the panel and the tree now look again right away and once more a moment later, as Windows may finish the work after a confirmation or progress dialog.",
+            "New: Explorer-style slow double-click rename in the file panels. Clicking the one selected item (not `..`) again with the left mouse button, without Ctrl/Shift/Alt and without dragging, starts Rename after the Windows double-click time. A real (fast) double-click, a change of selection, a drag, a key press or the focus leaving the panel cancels it, so a double-click always opens and never renames."
+          ]
+        },
         {
           "version": "1.0.1",
           "date": "2026-11-26",
@@ -739,17 +750,20 @@
       "placeholder": false,
       "altDownloads": [
         {
-          "filename": "NeoCommander-1.0.1-win-x64-small.zip",
+          "filename": "NeoCommander-1.0.2-win-x64-small.zip",
           "label": "Framework-dependent (needs .NET 8 Desktop Runtime)",
-          "sizeBytes": 18041896,
-          "download": "https://github.com/josfam76/neoapps/releases/download/neocommander-1.0.1/NeoCommander-1.0.1-win-x64-small.zip"
+          "sizeBytes": 18059180,
+          "sha256": "ff615c13abd46cac62709ef9e525a68c17d1b5fe5c82f070e75786e3aaec4f31",
+          "download": "https://github.com/josfam76/neoapps/releases/download/neocommander-1.0.2/NeoCommander-1.0.2-win-x64-small.zip"
         }
       ],
       "screenshots": [
         "images/neocommander/1-ultramodern.png",
         "images/neocommander/2-settings.png",
         "images/neocommander/3-classic.png"
-      ]
+      ],
+      "releaseTag": "neocommander-1.0.2",
+      "sha256": "922624dbf8827cb507a667f1c4aefc087f2836e3cd368122cb5b640f4e167dc1"
     }
   ]
 }
