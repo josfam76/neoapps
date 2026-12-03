@@ -673,7 +673,7 @@
     {
       "id": "neocommander",
       "name": "NeoCommander",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "tagline": "A portable two-panel file manager for Windows, inspired by Norton Commander and Windows Explorer.",
       "description": "NeoCommander is a portable two-panel file manager for Windows, inspired by Norton Commander (NC) and Windows Explorer. It pairs a fast keyboard-driven workflow (tabs, F-keys, queued copy and move, multi-rename, folder sync) with Explorer's shell context menu, thumbnails, Recycle Bin and drag and drop, plus extras like Quick Commands, a terminal panel, drive-wide search, disk usage and FTP/SFTP. No installer: unzip and run, in English, Swedish or Greek.",
       "features": [
@@ -694,15 +694,23 @@
         "Self-contained zip: nothing else to install",
         "Framework-dependent zip: .NET 8 Desktop Runtime (x64)"
       ],
-      "download": "https://github.com/josfam76/neoapps/releases/download/neocommander-1.0.2/NeoCommander-1.0.2-win-x64.zip",
-      "filename": "NeoCommander-1.0.2-win-x64.zip",
-      "sizeBytes": 69304586,
+      "download": "https://github.com/josfam76/neoapps/releases/download/neocommander-1.0.3/NeoCommander-1.0.3-win-x64.zip",
+      "filename": "NeoCommander-1.0.3-win-x64.zip",
+      "sizeBytes": 69808497,
       "screenshot": "images/neocommander/1-ultramodern.png",
       "icon": "images/neocommander-icon.png",
       "comingSoon": false,
       "prerelease": false,
       "run": "Unzip and run NeoCommander/NeoCommander.exe. There is no installer.",
       "changelog": [
+        {
+          "version": "1.0.3",
+          "date": "2026-12-03",
+          "changes": [
+            "New: you can select several files and folders by dragging a rectangle over them, in both panels, in every tab, in the details list and in thumbnails, in Ultra Modern and in Classic. Start the drag on empty space (below the last row, or in a gap), or — when the list is full and there is no empty space — in the Ext, Size, Modified or Attr columns, or in the blank to the right of the file name, just as in Windows Explorer's Details view. Dragging the icon or the file name still starts a file drag-and-drop. A short movement is needed before the box appears, so a normal click never flashes a rectangle. The selection updates as you drag; \"..\" is never selected. Ctrl+drag toggles the items in the box, Shift+drag adds them. If you drag past the top or bottom of the list, it scrolls, and items that have gone off the screen stay selected as long as they still fall inside the rectangle. Esc or releasing the mouse finishes cleanly. The footer shows the count and size while you drag. A pending slow-double-click rename is cancelled when a drag starts. Single click, Ctrl/Shift+click, a fast double-click to open, a slow double-click to rename, the Windows right-click menu and file drag-and-drop keep working as before.",
+            "New: optional selection checkboxes on the left of each file or folder (not \"..\"), in both panels and every tab. Turn them on in Settings → \"Show selection checkboxes\" (Svenska: \"Visa kryssrutor för markering\", Ελληνικά: \"Εμφάνιση πλαισίων επιλογής\"). The change applies at once, without restarting. Clicking a box ticks or unticks that item without clearing the others. The header has a select-all box. The boxes stay in step with the list selection, the drag rectangle, Ctrl/Shift and the keyboard, and they do not start a double-click, a rename or a drag."
+          ]
+        },
         {
           "version": "1.0.2",
           "date": "2026-12-01",
@@ -750,11 +758,11 @@
       "placeholder": false,
       "altDownloads": [
         {
-          "filename": "NeoCommander-1.0.2-win-x64-small.zip",
+          "filename": "NeoCommander-1.0.3-win-x64-small.zip",
           "label": "Framework-dependent (needs .NET 8 Desktop Runtime)",
-          "sizeBytes": 18059180,
-          "sha256": "ff615c13abd46cac62709ef9e525a68c17d1b5fe5c82f070e75786e3aaec4f31",
-          "download": "https://github.com/josfam76/neoapps/releases/download/neocommander-1.0.2/NeoCommander-1.0.2-win-x64-small.zip"
+          "sizeBytes": 18563429,
+          "sha256": "f969eec4af1ad6b0c93d13bbee04b2848e70c409851e9cabb5185fecdb22258b",
+          "download": "https://github.com/josfam76/neoapps/releases/download/neocommander-1.0.3/NeoCommander-1.0.3-win-x64-small.zip"
         }
       ],
       "screenshots": [
@@ -762,8 +770,8 @@
         "images/neocommander/2-settings.png",
         "images/neocommander/3-classic.png"
       ],
-      "releaseTag": "neocommander-1.0.2",
-      "sha256": "922624dbf8827cb507a667f1c4aefc087f2836e3cd368122cb5b640f4e167dc1"
+      "releaseTag": "neocommander-1.0.3",
+      "sha256": "dffc4a639e1287eb8a61a0d1d0832400cffd85338a9575e2e8ad664b71babad4"
     }
   ]
 }
