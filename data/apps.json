@@ -673,7 +673,7 @@
     {
       "id": "neocommander",
       "name": "NeoCommander",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "tagline": "A portable two-panel file manager for Windows, inspired by Norton Commander and Windows Explorer.",
       "description": "NeoCommander is a portable two-panel file manager for Windows, inspired by Norton Commander (NC) and Windows Explorer. It pairs a fast keyboard-driven workflow (tabs, F-keys, queued copy and move, multi-rename, folder sync) with Explorer's shell context menu, thumbnails, Recycle Bin and drag and drop, plus extras like Quick Commands, a terminal panel, drive-wide search, disk usage and FTP/SFTP. No installer: unzip and run, in English, Swedish or Greek.",
       "features": [
@@ -694,15 +694,24 @@
         "Self-contained zip: nothing else to install",
         "Framework-dependent zip: .NET 8 Desktop Runtime (x64)"
       ],
-      "download": "https://github.com/josfam76/neoapps/releases/download/neocommander-1.0.3/NeoCommander-1.0.3-win-x64.zip",
-      "filename": "NeoCommander-1.0.3-win-x64.zip",
-      "sizeBytes": 69808497,
+      "download": "https://github.com/josfam76/neoapps/releases/download/neocommander-1.0.4/NeoCommander-1.0.4-win-x64.zip",
+      "filename": "NeoCommander-1.0.4-win-x64.zip",
+      "sizeBytes": 69822748,
       "screenshot": "images/neocommander/1-ultramodern.png",
       "icon": "images/neocommander-icon.png",
       "comingSoon": false,
       "prerelease": false,
       "run": "Unzip and run NeoCommander/NeoCommander.exe. There is no installer.",
       "changelog": [
+        {
+          "version": "1.0.4",
+          "date": "2026-12-05",
+          "changes": [
+            "Fixed: after expanding a few folders the navigation tree could get \"stuck\": wherever you clicked afterwards, the tree kept opening (and expanding or collapsing) the folder whose chevron you had clicked last, instead of the folder you clicked on. Clicking a chevron never let go of the mouse. Now the chevron lets go as soon as you release the button, so every click opens and highlights exactly the folder you click, however much you expand and collapse. Clicking a chevron now only expands or collapses that folder (like Windows Explorer); click the folder's name to open it. If the mouse should ever get held again, the next click frees it, and this is written to `neocommander.log`.",
+            "Fixed: an expanded folder could show folders that are not inside it. For example, after expanding a drive and then `Program Files (x86)`, folders from the root of the drive appeared mixed in with the real subfolders of `Program Files (x86)` (clicking one still opened its real location). Each folder in the tree now only ever lists its own direct subfolders, each one once, whether it is loading for the first time or being brought up to date after a change. A folder that already shows the wrong ones is repaired the next time it is refreshed or expanded, and its correct subfolders keep their expanded state.",
+            "Fixed: if loading a folder in the tree failed half way, it could stay on \"Loading…\" and never expand again. It now goes back to normal so the next expand tries again, and the error is written to `neocommander.log`."
+          ]
+        },
         {
           "version": "1.0.3",
           "date": "2026-12-03",
@@ -758,11 +767,11 @@
       "placeholder": false,
       "altDownloads": [
         {
-          "filename": "NeoCommander-1.0.3-win-x64-small.zip",
+          "filename": "NeoCommander-1.0.4-win-x64-small.zip",
           "label": "Framework-dependent (needs .NET 8 Desktop Runtime)",
-          "sizeBytes": 18563429,
-          "sha256": "f969eec4af1ad6b0c93d13bbee04b2848e70c409851e9cabb5185fecdb22258b",
-          "download": "https://github.com/josfam76/neoapps/releases/download/neocommander-1.0.3/NeoCommander-1.0.3-win-x64-small.zip"
+          "sizeBytes": 18580356,
+          "sha256": "f43abdb39de0c0f89a6ca78b6ed7ee11e78b8d9ff3776b0d85a3b4c0b3682f8c",
+          "download": "https://github.com/josfam76/neoapps/releases/download/neocommander-1.0.4/NeoCommander-1.0.4-win-x64-small.zip"
         }
       ],
       "screenshots": [
@@ -770,8 +779,8 @@
         "images/neocommander/2-settings.png",
         "images/neocommander/3-classic.png"
       ],
-      "releaseTag": "neocommander-1.0.3",
-      "sha256": "dffc4a639e1287eb8a61a0d1d0832400cffd85338a9575e2e8ad664b71babad4"
+      "releaseTag": "neocommander-1.0.4",
+      "sha256": "8b98f8a5ff7a6d96f85c9f0377c7a35e2fd0ca91655fed9c9aa5feaa95c666f4"
     },
     {
       "id": "neobench",
