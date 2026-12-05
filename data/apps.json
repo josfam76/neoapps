@@ -772,6 +772,126 @@
       ],
       "releaseTag": "neocommander-1.0.3",
       "sha256": "dffc4a639e1287eb8a61a0d1d0832400cffd85338a9575e2e8ad664b71babad4"
+    },
+    {
+      "id": "neobench",
+      "name": "NeoBench",
+      "version": "1.0.0",
+      "tagline": "A portable benchmark, stress test and hardware information app for Windows.",
+      "description": "NeoBench shows what is in the PC and how fast it is, in the spirit of CPU-Z, Cinebench, AIDA64, CrystalDiskMark and OCCT. It reports CPU, mainboard, memory, GPU, disk and Windows details, then runs CPU, memory, GPU and disk benchmarks with clear scores (Single-core, Multi-core and CPU score; 3D, Compute and GPU score; Memory and Disk scores). A stress mode watches temperatures, throttling and errors, a health check flags disk SMART problems, high temperatures and battery wear, and every run is saved with history charts, an HTML report and a plain-text log.",
+      "features": [
+        "Hardware information for CPU (CPUID: cores, caches, SSE/AVX/AVX-512), mainboard and BIOS, memory modules, GPUs, disks and Windows",
+        "Live sensors (temperatures, clocks, fans, voltages, power) via LibreHardwareMonitor; optional PawnIO driver",
+        "CPU benchmark: prime sieve, compression, hashing, AVX2 matrix math and a ray tracer — Single-core, Multi-core and CPU score",
+        "Memory benchmark: read, write and copy bandwidth plus pointer-chasing latency — Memory score",
+        "GPU benchmark: a Direct3D 11 3D scene plus verified compute — 3D score, Compute score and GPU score",
+        "Disk benchmark in the style of CrystalDiskMark (sequential and random) — Disk score",
+        "Stress tests for CPU, RAM and GPU with live temperatures, throttling and a PASS/FAIL verdict; quick RAM error test",
+        "Health check for disk SMART/wear, temperatures, battery wear and free space",
+        "Saved results with history charts, compare two runs, HTML report, and a plain-text results log",
+        "Ultra Modern theme by default, or Classic (follows Windows light/dark mode)",
+        "Portable: unzip and run; two zips (self-contained, or small with the .NET 8 Desktop Runtime)"
+      ],
+      "requirements": [
+        "Windows 10 or 11, 64-bit",
+        "Self-contained zip: nothing else to install",
+        "Framework-dependent zip: .NET 8 Desktop Runtime (x64)",
+        "Administrator rights are optional (needed only for some CPU, mainboard and disk sensors)",
+        "PawnIO driver for full CPU and mainboard sensor readings (optional; the app can install it)"
+      ],
+      "run": "Unzip and run NeoBench/NeoBench.exe. There is no installer.",
+      "download": "https://github.com/josfam76/neoapps/releases/download/neobench-1.0.0/NeoBench-1.0.0-win-x64.zip",
+      "filename": "NeoBench-1.0.0-win-x64.zip",
+      "sizeBytes": 56236311,
+      "screenshot": "images/neobench/1-overview.png",
+      "screenshotCaption": null,
+      "icon": "images/neobench-icon.png",
+      "placeholder": false,
+      "comingSoon": false,
+      "prerelease": false,
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "changes": [
+            "First public release: a portable benchmark, stress test and hardware information app for Windows.",
+            "Hardware information for CPU (CPUID: cores, caches, SSE/AVX/AVX-512), mainboard and BIOS, memory modules, GPUs, disks and Windows, plus live sensors (LibreHardwareMonitor; optional PawnIO driver).",
+            "CPU benchmark with Single-core, Multi-core and CPU scores (prime sieve, compression, hashing, AVX2 matrix math, ray tracer).",
+            "Memory benchmark with read, write and copy bandwidth, pointer-chasing latency, and a Memory score.",
+            "GPU benchmark with a Direct3D 11 3D score, a compute score and a GPU score.",
+            "Disk benchmark in the style of CrystalDiskMark (sequential and random) with a Disk score.",
+            "Stress tests for CPU, RAM and GPU, a quick RAM error test, and a health check (disk SMART/wear, temperatures, battery).",
+            "Saved results with history charts, compare two runs, HTML export, and a plain-text results log.",
+            "Ultra Modern theme by default, or Classic. Two zips: self-contained, or a smaller one that needs the .NET 8 Desktop Runtime."
+          ]
+        }
+      ],
+      "screenshots": [
+        {
+          "src": "images/neobench/1-overview.png",
+          "alt": "NeoBench Overview in the Ultra Modern theme, with a GPU score of 21 323 on a real Windows PC"
+        },
+        {
+          "src": "images/neobench/2-settings.png",
+          "alt": "NeoBench Settings in the Ultra Modern theme, on a real Windows PC"
+        },
+        {
+          "src": "images/neobench/3-cpu-info.png",
+          "alt": "NeoBench CPU information"
+        },
+        {
+          "src": "images/neobench/4-cpu-bench.png",
+          "alt": "NeoBench CPU benchmark with Single-core, Multi-core and CPU scores"
+        },
+        {
+          "src": "images/neobench/5-memory-bench.png",
+          "alt": "NeoBench memory benchmark"
+        },
+        {
+          "src": "images/neobench/6-gpu-bench.png",
+          "alt": "NeoBench GPU benchmark"
+        },
+        {
+          "src": "images/neobench/7-disk-bench.png",
+          "alt": "NeoBench disk benchmark"
+        },
+        {
+          "src": "images/neobench/8-health.png",
+          "alt": "NeoBench health check"
+        },
+        {
+          "src": "images/neobench/9-stress.png",
+          "alt": "NeoBench stress test"
+        },
+        {
+          "src": "images/neobench/10-results.png",
+          "alt": "NeoBench results history"
+        },
+        {
+          "src": "images/neobench/11-classic.png",
+          "alt": "NeoBench in the Classic theme"
+        }
+      ],
+      "releaseTag": "neobench-1.0.0",
+      "downloadReport": {
+        "name": "NeoBench",
+        "tags": [
+          "neobench-"
+        ],
+        "filenames": [
+          "NeoBench-"
+        ]
+      },
+      "sha256": "0c4822c6c7e33a8b8c608ad28081c9f620e60dbf6ee9cd210405e203b6b33bb9",
+      "altDownloads": [
+        {
+          "filename": "NeoBench-1.0.0-win-x64-small.zip",
+          "label": "Framework-dependent (needs .NET 8 Desktop Runtime)",
+          "sizeBytes": 5346493,
+          "sha256": "6f2d6922bc33ccee8558601b59b4d3421921fe1dd30edbb63d82fdcb34dc9e81",
+          "download": "https://github.com/josfam76/neoapps/releases/download/neobench-1.0.0/NeoBench-1.0.0-win-x64-small.zip"
+        }
+      ]
     }
   ]
 }
