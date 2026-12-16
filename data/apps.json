@@ -333,7 +333,7 @@
       "run": "Unzip and run NeoCalc/bin/NeoCalc.exe.",
       "download": "https://github.com/josfam76/neoapps/releases/download/neocalc-1.0.2/NeoCalc-1.0.2.zip",
       "filename": "NeoCalc-1.0.2.zip",
-      "sizeBytes": 664090,
+      "sizeBytes": 665148,
       "screenshot": "images/neocalc/1-notepad.png",
       "screenshotCaption": null,
       "icon": null,
