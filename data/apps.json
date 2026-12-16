@@ -315,9 +315,9 @@
     {
       "id": "neocalc",
       "name": "NeoCalc",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "tagline": "A notepad calculator that answers as you type, plus a full Windows 11-style calculator.",
-      "description": "NeoCalc is a notepad calculator for Windows: type plain-language calculations one per line and the answers appear as you type. It handles percentages, variables, sums, units, time zones and live currency (for example `10 SEK in USD`, `15% off 400`, `5 km in miles`). A mode menu also opens Standard, Scientific, Programmer and Converter modes, like Windows 11 Calculator. It's portable, and your notes are autosaved.",
+      "description": "NeoCalc is a notepad calculator for Windows: type plain-language calculations one per line and the answers appear as you type. It handles percentages, variables, sums, units, time zones and live currency (for example `10 SEK in USD`, `15% off 400`, `5 km in miles`). A mode menu also opens Standard, Scientific, Programmer and Converter modes, like Windows 11 Calculator. A Help & examples panel shows example calculations with their live results. The interface is available in eight languages: English, Swedish, Greek, Spanish, French, German, Japanese and Chinese. Choose the Ultra Modern theme or the Windows theme, which follows the Windows light/dark mode and accent colour. It's portable, and your notes are autosaved.",
       "features": [
         "Plain-language calculations, one per line, with live answers",
         "Percentages, variables, sums, units, time zones and live currency",
@@ -331,9 +331,9 @@
         ".NET 8 Desktop Runtime (x64)"
       ],
       "run": "Unzip and run NeoCalc/bin/NeoCalc.exe.",
-      "download": "https://github.com/josfam76/neoapps/releases/download/neocalc-1.0.1/NeoCalc-1.0.1.zip",
-      "filename": "NeoCalc-1.0.1.zip",
-      "sizeBytes": 599425,
+      "download": "https://github.com/josfam76/neoapps/releases/download/neocalc-1.0.2/NeoCalc-1.0.2.zip",
+      "filename": "NeoCalc-1.0.2.zip",
+      "sizeBytes": 664090,
       "screenshot": "images/neocalc/1-notepad.png",
       "screenshotCaption": null,
       "icon": null,
@@ -341,6 +341,16 @@
       "comingSoon": false,
       "prerelease": false,
       "changelog": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-16",
+          "changes": [
+            "Help & examples: a ? button in the title bar or F1 opens a panel of example calculations in 17 groups (length, data sizes, weight, volume, temperature, percentages, variables, currency and more). Each one shows its live result and has Copy and Insert buttons, and double-clicking an example adds it to the notepad.",
+            "Language setting: English (default), Swedish, Greek, Spanish, French, German, Japanese and Chinese. The whole interface switches straight away.",
+            "New Windows theme next to Ultra Modern. It follows Windows light/dark mode and the accent colour, and Ultra Modern stays the default.",
+            "Fixes: wider Settings and Help sidebars, and labels now wrap instead of being cut off."
+          ]
+        },
         {
           "version": "1.0.1",
           "date": "",
@@ -364,7 +374,8 @@
         "images/neocalc/1-notepad.png",
         "images/neocalc/2-standard.png",
         "images/neocalc/3-converter.png"
-      ]
+      ],
+      "releaseTag": "neocalc-1.0.2"
     },
     {
       "id": "neohealth",
