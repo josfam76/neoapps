@@ -684,9 +684,9 @@
     {
       "id": "neocommander",
       "name": "NeoCommander",
-      "version": "1.0.4",
+      "version": "1.0.6",
       "tagline": "A portable two-panel file manager for Windows, inspired by Norton Commander and Windows Explorer.",
-      "description": "NeoCommander is a portable two-panel file manager for Windows, inspired by Norton Commander (NC) and Windows Explorer. It pairs a fast keyboard-driven workflow (tabs, F-keys, queued copy and move, multi-rename, folder sync) with Explorer's shell context menu, thumbnails, Recycle Bin and drag and drop, plus extras like Quick Commands, a terminal panel, drive-wide search, disk usage and FTP/SFTP. No installer: unzip and run, in English, Swedish or Greek.",
+      "description": "NeoCommander is a portable two-panel file manager for Windows, inspired by Norton Commander (NC) and Windows Explorer. It pairs a fast keyboard-driven workflow (tabs, F-keys, queued copy and move, multi-rename, folder sync) with Explorer's shell context menu, thumbnails, Recycle Bin and drag and drop, plus extras like Quick Commands, a terminal panel, drive-wide search, disk usage and FTP/SFTP. No installer: unzip and run, in English, Swedish, Greek, Spanish, French, German, Japanese or Simplified Chinese.",
       "features": [
         "Two panels with tabs, an F-key bar and a clickable breadcrumb",
         "Queued copy, move and delete with pause, resume, cancel, conflict handling and Recycle Bin",
@@ -697,7 +697,7 @@
         "Fast search across drives (NTFS MFT when run as administrator), duplicate finder and disk-usage view",
         "Multi-rename, folder compare and sync, MD5/SHA checksums and batch HEIC → JPG",
         "Quick Commands (Ctrl+Shift+P), saved workspaces and a built-in terminal panel",
-        "Ultra Modern and Classic themes; English, Swedish and Greek",
+        "Ultra Modern and Classic themes; English, Swedish, Greek, Spanish, French, German, Japanese and Simplified Chinese",
         "Portable: all settings live in config.json next to the exe"
       ],
       "requirements": [
@@ -705,15 +705,27 @@
         "Self-contained zip: nothing else to install",
         "Framework-dependent zip: .NET 8 Desktop Runtime (x64)"
       ],
-      "download": "https://github.com/josfam76/neoapps/releases/download/neocommander-1.0.4/NeoCommander-1.0.4-win-x64.zip",
-      "filename": "NeoCommander-1.0.4-win-x64.zip",
-      "sizeBytes": 69822748,
+      "download": "https://github.com/josfam76/neoapps/releases/download/neocommander-1.0.6/NeoCommander-1.0.6-win-x64.zip",
+      "filename": "NeoCommander-1.0.6-win-x64.zip",
+      "sizeBytes": 69877001,
       "screenshot": "images/neocommander/1-ultramodern.png",
       "icon": "images/neocommander-icon.png",
       "comingSoon": false,
       "prerelease": false,
       "run": "Unzip and run NeoCommander/NeoCommander.exe. There is no installer.",
       "changelog": [
+        {
+          "version": "1.0.6",
+          "date": "2026-12-18",
+          "changes": [
+            "New: Windows is kept from going to sleep or hibernating while a file operation is running (copy, move, delete, extract, upload, download, conversion…). NeoCommander asks for this only while at least one operation is running, and releases it when every operation has finished, failed, been canceled or been paused, and when the program closes. The monitor can still turn off as usual, and your power settings are not changed. Turn it off in Settings → File operations → Prevent sleep or hibernation while file operations are running (on by default); the change takes effect at once.",
+            "New: five more interface languages. Settings → Language now offers English (default), Swedish (Svenska), Greek (Ελληνικά), Spanish (Español), French (Français), German (Deutsch), Japanese (日本語) and Simplified Chinese (简体中文). The language is saved in config.json as before, and --lang es, --lang fr and the other codes also work.",
+            "Fixed: the whole program felt slow while copying or moving a few big files to a network share (for example from an SSD to a NAS). Dragging the File operations window, scrolling a list or clicking was sluggish until the operation finished. Change reports from a big file growing on a share are now merged, so the window stays responsive. Copy and move speed did not change.",
+            "Fixed: while a copy or move is writing into a folder that is open in a panel, the panel no longer reloads itself over and over (each reload of a network folder is slow). It waits until the folder has been quiet for a second, reloads at most every two seconds, and always shows the final result when the operation ends.",
+            "Fixed: watching the open folder for changes no longer happens on the screen thread, so switching to a slow or sleeping network folder cannot freeze the window. The same goes for the checks made right after you confirm a copy or move (does the target folder exist, is it inside the source).",
+            "Speed and time remaining, pause, resume, cancel, the queue, the conflict questions, and the live update of panels and tree after an operation work as before."
+          ]
+        },
         {
           "version": "1.0.4",
           "date": "2026-12-05",
@@ -772,11 +784,11 @@
       "placeholder": false,
       "altDownloads": [
         {
-          "filename": "NeoCommander-1.0.4-win-x64-small.zip",
+          "filename": "NeoCommander-1.0.6-win-x64-small.zip",
           "label": "Framework-dependent (needs .NET 8 Desktop Runtime)",
-          "sizeBytes": 18580356,
-          "sha256": "f43abdb39de0c0f89a6ca78b6ed7ee11e78b8d9ff3776b0d85a3b4c0b3682f8c",
-          "download": "https://github.com/josfam76/neoapps/releases/download/neocommander-1.0.4/NeoCommander-1.0.4-win-x64-small.zip"
+          "sizeBytes": 18634616,
+          "sha256": "9b708a31f886830f125a1ceada11912476e0e3f3e85f2e47909c719800815928",
+          "download": "https://github.com/josfam76/neoapps/releases/download/neocommander-1.0.6/NeoCommander-1.0.6-win-x64-small.zip"
         }
       ],
       "screenshots": [
@@ -784,8 +796,8 @@
         "images/neocommander/2-settings.png",
         "images/neocommander/3-classic.png"
       ],
-      "releaseTag": "neocommander-1.0.4",
-      "sha256": "8b98f8a5ff7a6d96f85c9f0377c7a35e2fd0ca91655fed9c9aa5feaa95c666f4"
+      "releaseTag": "neocommander-1.0.6",
+      "sha256": "77131947658641379c6259d2165bced971c4299f73b881d5a305785ede6a06f5"
     },
     {
       "id": "neobench",
