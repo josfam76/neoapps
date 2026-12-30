@@ -964,6 +964,119 @@
           "download": "https://github.com/josfam76/neoapps/releases/download/neobench-1.2.0/NeoBench-1.2.0-win-x64-small.zip"
         }
       ]
+    },
+    {
+      "id": "neoconvert",
+      "name": "NeoConvert",
+      "version": "1.0.1",
+      "tagline": "A portable converter for images, videos and audio, with GPU acceleration.",
+      "description": "NeoConvert converts images with Magick.NET and videos and audio with FFmpeg, which it can download automatically or use from a custom location. Drop individual files, mixed batches or whole folders, review the Before You Convert preview and size estimates, then convert when you are ready. Video conversion uses NVIDIA NVENC, AMD AMF or Intel Quick Sync when available and falls back to the CPU. Converted files are saved beside the originals by default and never overwrite them. All settings are stored in one portable JSON file next to the app. Available in English, Swedish, Greek, Spanish, French, German, Japanese and Chinese.",
+      "features": [
+        "Convert images, including HEIC, to JPG, PNG, WebP, AVIF, BMP, TIFF or ICO, with EXIF auto-rotation and metadata preservation",
+        "Convert videos to MP4 (H.264/H.265), MKV, WebM or GIF, or extract their audio",
+        "Convert audio to MP3, FLAC, WAV, AAC, OGG or Opus while preserving tags and cover art",
+        "FFmpeg is downloaded automatically, or you can select your own FFmpeg",
+        "GPU video encoding with NVIDIA NVENC, AMD AMF or Intel Quick Sync; on by default with a Settings toggle, GPU/CPU indicators and automatic CPU fallback",
+        "Drag and drop individual files, mixed batches and whole folders, including nested subfolders",
+        "Before You Convert preview with estimated output sizes per file and for the whole batch, plus actual savings afterwards",
+        "Source-quality matching prevents unnecessary file size bloat by keeping quality and bitrates from exceeding the source",
+        "Basic and Advanced conversion settings for each category, per-category defaults, individual file overrides and custom presets",
+        "Preserves folder structure and safely auto-renames files when the output name already exists",
+        "Live progress and Windows taskbar progress, Pause/Resume/Cancel/Skip, and live CPU, GPU and RAM graphs",
+        "Optional detailed log for each conversion, with summary logs per batch (off by default)",
+        "All settings in a single portable JSON file next to NeoConvert.exe",
+        "Ultra Modern theme by default, with Classic as an alternative",
+        "8 UI languages: English (default), Swedish, Greek, Spanish, French, German, Japanese and Chinese",
+        "About window with version, diagnostic and license information"
+      ],
+      "requirements": [
+        "Windows 10 or 11, 64-bit",
+        "Self-contained zip: no .NET runtime installation needed",
+        "Framework-dependent zip: .NET 8 Desktop Runtime (x64)",
+        "Video and audio conversion need FFmpeg (downloaded automatically over the internet, or a custom local FFmpeg path)",
+        "Optional: NVIDIA, AMD or Intel GPU with a supported hardware video encoder; otherwise the CPU is used"
+      ],
+      "run": "Unzip and run NeoConvert/NeoConvert.exe. There is no installer.",
+      "download": "https://github.com/josfam76/neoapps/releases/download/neoconvert-1.0.1/NeoConvert-1.0.1-win-x64.zip",
+      "filename": "NeoConvert-1.0.1-win-x64.zip",
+      "sizeBytes": 63942791,
+      "screenshot": "images/neoconvert/1-main.png",
+      "screenshotCaption": null,
+      "icon": "images/neoconvert-icon.png",
+      "placeholder": false,
+      "comingSoon": false,
+      "prerelease": false,
+      "changelog": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-30",
+          "changes": [
+            "Added the version to the main window and Settings window titles.",
+            "Added a themed About window with diagnostic information, Copy info and Open app folder buttons, and third-party component links. All packages now include LICENSE and THIRD-PARTY-NOTICES.txt.",
+            "Fixed source-quality matching that could raise audio, video, or image quality above the source. Matched audio bitrates now round down to a supported encoder bitrate, including audio tracks in videos.",
+            "The pre-flight summary now shows effective conversion settings and notes that re-encoding lossy MP3 to MP3 does not improve quality.",
+            "Fixed the Conversion settings side panel so a slim, themed scrollbar uses a reserved gutter with consistent spacing on Image, Video, and Audio in both Ultra Modern and Classic themes. The header and tabs stay visible, and the mouse wheel scrolls over all panel controls.",
+            "Added Basic (default) and Advanced modes for each category, with quality presets and saved mode selection per category.",
+            "Added Save as default and Reset to default actions for each category, plus a button to reset an individual file to its category default.",
+            "Removed the language dropdown and theme toggle from the main window header; both remain available in Settings → General.",
+            "Added an always-visible 60-second RAM graph and renamed the graph setting to showSystemGraphs, migrating existing configurations.",
+            "Added a global GPU acceleration toggle, detected encoder details, and GPU/CPU/Copy indicators in the queue, pre-flight summary, and conversion status, including fallback reasons.",
+            "Added optional detailed conversion logs (off by default), with a portable default log folder and automatic cleanup.",
+            "Fixed clipped text in text boxes and dropdowns across the Ultra Modern and Classic themes: inputs now grow to fit their vertically centered text, and the log retention field is wider and accepts digits only."
+          ]
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "changes": [
+            "Initial version of NeoConvert for Windows (x64 portable), not published separately. Included in the first public release, 1.0.1.",
+            "Image conversion via Magick.NET (HEIC/HEIF, JPG, PNG, WebP, AVIF, BMP, TIFF, ICO, GIF) with EXIF auto-rotate, metadata preservation, alpha handling, and resize options.",
+            "Video & audio conversion via FFmpeg with auto-download into app folder or custom local FFmpeg path selection.",
+            "Hardware GPU encoder auto-detection (NVIDIA NVENC, AMD AMF, Intel Quick Sync) with automatic CPU fallback.",
+            "Mixed-batch drag-and-drop with recursive subfolder scanning, pre-flight \"Before You Convert\" summary, smart format recommendations, and size estimation.",
+            "Collapsible Advanced panel, Custom Presets, animated Ultra Modern progress bar + Windows taskbar progress, Pause/Resume/Cancel/Skip, and always-visible CPU/GPU sparkline graphs.",
+            "Portable neoconvert-config.json, Ultra Modern (default) + Classic themes, and all 8 Neo suite UI languages.",
+            "Fixed a UI crash (System.FormatException) when a conversion finished or was cancelled: elapsed time in the completion summary used an invalid TimeSpan format (mm:ss with an unescaped colon). All duration displays (completion summary, live elapsed/ETA, media durations in the queue) now use a shared safe DurationFormatter that also shows hours and days correctly.",
+            "Cancelling or failing a job now writes to a temporary work file and only moves it to the planned output when finished, so partial outputs are removed without touching originals or files that already existed at the output path. FFmpeg child processes are killed and waited for before cleanup. Buttons, progress bar and taskbar progress reset cleanly after cancel, and cancelled items can be converted again.",
+            "Fixed the CPU/GPU graphs showing \"GPU N/A\": the PDH counter paths were missing their backslashes. GPU usage now uses PdhAddEnglishCounterW on \\GPU Engine(*)\\Utilization Percentage (works on localized Windows), with NVIDIA NVML and WMI fallbacks. CPU usage now uses locale-independent GetSystemTimes.",
+            "Added source-quality matching (enabled by default, with a Settings toggle): converts already-compressed images, video, and audio with quality or bitrate capped to the source, shows matched files and warnings about estimated size increases, and lets manual per-file overrides take priority."
+          ]
+        }
+      ],
+      "screenshots": [
+        {
+          "src": "images/neoconvert/1-main.png",
+          "alt": "NeoConvert 1.0.1 main window in the Ultra Modern theme on Windows, with NVIDIA NVENC detected"
+        },
+        {
+          "src": "images/neoconvert/2-queue.png",
+          "alt": "NeoConvert conversion queue with FLAC files set to MP3, estimated sizes and the Basic audio settings"
+        },
+        {
+          "src": "images/neoconvert/3-settings.png",
+          "alt": "NeoConvert Settings showing theme, language, output destination, source-quality matching and logging options"
+        }
+      ],
+      "releaseTag": "neoconvert-1.0.1",
+      "downloadReport": {
+        "name": "NeoConvert",
+        "tags": [
+          "neoconvert-"
+        ],
+        "filenames": [
+          "NeoConvert-"
+        ]
+      },
+      "sha256": "40db31457d2391ac2e55f2754a2b37fb7ab98f5f88ea7b6d2a1458a67b392d23",
+      "altDownloads": [
+        {
+          "filename": "NeoConvert-1.0.1-win-x64-small.zip",
+          "label": "Framework-dependent (needs .NET 8 Desktop Runtime)",
+          "sizeBytes": 12195396,
+          "sha256": "9f29b1c3be6bc3ef6c72988c24cfac319f689ef94f9d1b76b810c831b95a2787",
+          "download": "https://github.com/josfam76/neoapps/releases/download/neoconvert-1.0.1/NeoConvert-1.0.1-win-x64-small.zip"
+        }
+      ]
     }
   ]
 }
