@@ -261,17 +261,20 @@
     {
       "id": "neograb",
       "name": "NeoGrab",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "tagline": "A sleek, modern downloader for YouTube and 1000+ sites, powered by yt-dlp.",
-      "description": "NeoGrab is a Windows desktop front-end for yt-dlp with the Ultra Modern dark-glass look. Paste a link, pick video or audio format and quality, choose a folder (defaults to the app's own folder) and download with live progress. It fetches the latest yt-dlp from GitHub on first run (plus Deno, and offers ffmpeg), has a one-click yt-dlp update button, and keeps settings in a portable config.json.",
+      "description": "NeoGrab is a Windows desktop front-end for yt-dlp with the Ultra Modern dark-glass look. Paste a link or a whole list of links, or import links from a file; pick video or audio format and quality, choose a folder (defaults to the app's own folder) and download with live progress. The download queue processes one item at a time and keeps unfinished downloads between restarts. It fetches the latest yt-dlp from GitHub on first run (plus Deno, and offers ffmpeg), has a one-click yt-dlp update button, and keeps settings in a portable config.json. Available in English, Swedish, Greek, Spanish, French, German, Japanese and Simplified Chinese.",
       "features": [
         "Paste a link, pick video or audio format and quality, and download with live progress",
+        "Paste several links at once or import links from any file; duplicate links are skipped",
+        "Queue tab downloads one item at a time, continues after failures and saves unfinished queues between restarts",
         "YouTube and 1000+ other sites, powered by yt-dlp",
         "Fetches the latest yt-dlp on first run, plus Deno, and offers ffmpeg",
         "One-click yt-dlp update",
         "Save to the app folder by default, or browse to another folder",
         "Playlist downloads, title/artist tags and optional thumbnail embedding",
         "Advanced tab for extra yt-dlp arguments",
+        "8 UI languages: English, Swedish, Greek, Spanish, French, German, Japanese and Simplified Chinese (under Advanced)",
         "Portable config.json next to the exe"
       ],
       "requirements": [
@@ -280,16 +283,29 @@
         "Internet connection (yt-dlp and Deno are downloaded on first run)"
       ],
       "run": "Unzip and run NeoGrab/NeoGrab.exe. Formerly YT-DLP-GUI.",
-      "download": "https://github.com/josfam76/neoapps/releases/download/neograb-1.0.1/NeoGrab-1.0.1.zip",
-      "filename": "NeoGrab-1.0.1.zip",
-      "sizeBytes": 287395,
-      "screenshot": "images/neograb/1-main.png",
+      "download": "https://github.com/josfam76/neoapps/releases/download/neograb-1.1.0/NeoGrab-1.1.0.zip",
+      "filename": "NeoGrab-1.1.0.zip",
+      "sizeBytes": 336315,
+      "screenshot": "images/neograb/2-queue.png",
       "screenshotCaption": null,
       "icon": "images/neograb-icon.png",
       "placeholder": false,
       "comingSoon": false,
       "prerelease": false,
       "changelog": [
+        {
+          "version": "1.1.0",
+          "date": "2027-01-02",
+          "changes": [
+            "Paste a whole list of links at once: NeoGrab finds every link whatever the layout, skips duplicates and adds them to a download queue.",
+            "New Import list button reads any file (any extension or none) and picks out only the links.",
+            "New Queue tab: downloads one at a time, keeps going after failures, shows overall progress (X of N), with Remove selected, Clear finished, Retry failed and Stop/resume.",
+            "Unfinished queues are saved and survive a restart.",
+            "UI languages: English, Swedish, Greek, Spanish, French, German, Japanese and Simplified Chinese (setting under Advanced).",
+            "Fix: a link left in the Link box no longer overrides an imported list.",
+            "Tighter spacing where needed so everything stays visible without scrolling."
+          ]
+        },
         {
           "version": "1.0.1",
           "date": "",
@@ -309,8 +325,11 @@
         }
       ],
       "screenshots": [
+        "images/neograb/2-queue.png",
         "images/neograb/1-main.png"
-      ]
+      ],
+      "releaseTag": "neograb-1.1.0",
+      "sha256": "b5a621ef5d2d6b1acbb206f8fd00af112e43c1c66e5a0bab5c673af2bdc24c52"
     },
     {
       "id": "neocalc",
